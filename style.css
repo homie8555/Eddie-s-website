@@ -1,0 +1,23 @@
+body { font-family: system-ui, sans-serif; margin: 0; }
+
+.navbar {
+  display: flex;
+  justify-content: space-between; /* main axis (horizontal) */
+  align-items: center;            /* cross axis (vertical) */
+  padding: 16px 24px;
+  background:#E1AD01;
+}
+
+.links {
+  display: flex;
+  gap: 20px;          /* space between items */
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+a { color: white; text-decoration: none; }
+.logo { font-weight: 70; }
+.card { padding: 16px; border-radius: 20px; background: #D3D3D3; max-width: 320px; font-family: system-ui; }
+.card img { border-radius: 50%; }
+.featured { background: #1110; color: white; }
